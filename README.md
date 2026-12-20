@@ -1,7 +1,7 @@
-# 💫 Hi, I'm Shivani Singh
+# Hi, I'm Shivani Singh
 **A passionate Economist,Researcher and Data Analyst**
 
-Email Me 👉 ✉️ **shivanisingh22834@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me **shivanisingh22834@gmail.com** For Collaboration/Project or Anything Else. 
 
 - 🔭 **I’m currently working on:** Data Analysis with Numpy and Pandas
 - 🌱 **I’m currently learning:** Tableau 
